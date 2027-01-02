@@ -4,7 +4,7 @@
 
 ### [jdmcasanova.com](https://jdmcasanova.com)
 
-I build and run software at [Drafted By](https://draftedby.com), the small remote studio I start working on in 2025. Seventeen products are live, for teachers, chess players, future French pensioners and people who collect Wikipedia articles. Customers fund them, with no investors.
+I build and run software at [Drafted By](https://draftedby.com), the small remote studio I started working on in 2025. Seventeen products are live, for teachers, chess players, future French pensioners and people who collect Wikipedia articles. Customers fund them, with no investors.
 
 Before that, I was Head of European Automation at WhatsApp, Business Network Engineer at OpenText and Technical Support Senior Advisor at Apple. I still teach [chess](https://jdchess.com) and [AI](https://jdteachai.com).
 
